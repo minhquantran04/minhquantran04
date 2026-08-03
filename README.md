@@ -6,7 +6,7 @@ Back - end developer
 
 A Software Engineering graduate with hands-on experience in software projects, API testing, workflow validation, project documentation, and Agile/Scrum collaboration. I am seeking a Project Management Trainee role where I can support cross-functional project coordination, organize knowledge-sharing activities, monitor progress with data, and apply AI/automation tools to improve team execution efficiency in fintech product operations.
 
-* 🌍  I'm based in Ho Chi Minh/Can Tho city
+* 🌍  I'm based in Ho Chi Minh city
 * ✉️  You can contact me at [mquwntran04@gmail.com](mailto:mquwntran04@gmail.com)
 * 🧠  I'm learning ASP.NET, DOCKER, Microservices, TOIEC certificate
 
