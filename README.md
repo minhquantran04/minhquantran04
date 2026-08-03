@@ -24,9 +24,6 @@ A Software Engineering graduate with hands-on experience in software projects, A
 
 
 
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/minhquantran04"><img src="https://github-readme-stats.vercel.app/api?username=minhquantran04&show_icons=true&hide=&count_private=true&title_color=3382ed&text_color=22c55e&icon_color=f97316&bg_color=27272a&hide_border=true&show_icons=true" alt="minhquantran04's GitHub stats" /></a>
 
 <a href="http://www.github.com/minhquantran04"><img src="https://github-readme-streak-stats.herokuapp.com/?user=minhquantran04&stroke=22c55e&background=27272a&ring=3382ed&fire=3382ed&currStreakNum=22c55e&currStreakLabel=3382ed&sideNums=22c55e&sideLabels=22c55e&dates=22c55e&hide_border=true" /></a>
 
