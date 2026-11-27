@@ -1,31 +1,86 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Quan
-============================================================================================================================
+<!-- ===================== HEADER ===================== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3382ed,100:22c55e&height=200&section=header&text=Hi%2C%20I'm%20Quan%20👋&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Developer%20Intern%20%40%20Pullman%20Morrison&descAlignY=58&descSize=18&animation=fadeIn" />
 
-Developer Intern @ Pullman Morrison | Aspiring Project Manager & AI Engineer
----------------------------------------------------------------------------
-
-A Software Engineering graduate currently working as a Developer Intern at Pullman Morrison (Vietnam branch), building **PullmanNext** — an internal recruitment system that supports job orders, candidate pipelines and placements. My day-to-day work covers feature development, UI bug fixing and writing clear bug descriptions for the team.
-
-I am growing toward a **Project Manager / AI Engineering** path: coordinating cross-functional work, tracking progress with data, and applying AI and automation tools to help teams deliver faster.
-
-* 🌍  I'm based in Ho Chi Minh City
-* 💼  Currently working on PullmanNext — Next.js / React + PostgreSQL on Supabase
-* 🧠  I'm learning ASP.NET, Docker, Microservices and Machine Learning
-* 🏅  TOEIC 820
-* ✉️  You can contact me at [mquwntran04@gmail.com](mailto:mquwntran04@gmail.com)
-
-### Skills
-
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a><a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" width="36" height="36" alt="C#" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="NextJs" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" width="36" height="36" alt="Material UI" /></a><a href="https://angular.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/angularjs-colored.svg" width="36" height="36" alt="Angular" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" width="36" height="36" alt=".NET" /></a>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3382ED&center=true&vCenter=true&width=600&lines=Developer+Intern+%40+Pullman+Morrison;Building+PullmanNext+with+Next.js+%2B+Supabase;Aspiring+Project+Manager+%26+AI+Engineer;Always+learning+something+new" alt="Typing SVG" />
+  </a>
 </p>
 
-### Socials
+<p align="center">
+  <a href="mailto:mquwntran04@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/minh-quan-tran-a43507328"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.facebook.com/mquwn04"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+  <a href="http://www.instagram.com/min.quwn_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.threads.net/@min.quwn_"><img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" /></a>
+</p>
 
-<p align="left"> <a href="https://www.facebook.com/mquwn04" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/minhquantran04" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/min.quwn_" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/minh-quan-tran-a43507328" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.threads.net/@min.quwn_" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" width="32" height="32" /> </picture> </a></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=minhquantran04&label=Profile%20views&color=3382ed&style=flat" />
+</p>
 
-### GitHub Stats
+---
 
-<a href="http://www.github.com/minhquantran04"><img src="https://github-readme-streak-stats.herokuapp.com/?user=minhquantran04&stroke=22c55e&background=27272a&ring=3382ed&fire=3382ed&currStreakNum=22c55e&currStreakLabel=3382ed&sideNums=22c55e&sideLabels=22c55e&dates=22c55e&hide_border=true" /></a>
+## 🙋‍♂️ About Me
 
-<a href="https://github.com/minhquantran04" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=minhquantran04&langs_count=10&title_color=3382ed&text_color=22c55e&icon_color=f97316&bg_color=27272a&hide_border=true&locale=en&custom_title=Top%20Languages" alt="Top Languages" /></a>
+```csharp
+public class Quan
+{
+    public string   Role      = "Developer Intern @ Pullman Morrison (Vietnam)";
+    public string   Location  = "Ho Chi Minh City, Vietnam";
+    public string   Education = "B.Eng. Software Engineering";
+    public string   Project   = "PullmanNext - internal recruitment system";
+    public string[] Stack     = { "Next.js", "React", "PostgreSQL", "Supabase" };
+    public string[] Learning  = { "ASP.NET", "Docker", "Microservices", "Machine Learning" };
+    public string   Goal      = "Project Manager / AI Engineer";
+    public string   English   = "TOEIC 820";
+}
+```
+
+- 💼 Working on **PullmanNext** — job orders, candidate pipelines and placements for a headhunting team
+- 🛠️ Day-to-day: building features, fixing UI bugs, writing clear bug reports
+- 🎯 Growing toward **Project Management & AI Engineering** — coordinating teams, tracking progress with data, and using AI/automation to ship faster
+
+---
+
+## 🧰 Tech Stack
+
+**Languages**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,js,java,c,cpp,html,css&theme=dark" />
+</p>
+
+**Frameworks & Libraries**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,dotnet,angular,bootstrap,materialui&theme=dark" />
+</p>
+
+**Database & Cloud**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,vercel&theme=dark" />
+</p>
+
+**Tools**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=minhquantran04&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3382ed&text_color=c9d1d9&icon_color=22c55e&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=minhquantran04&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=3382ed&text_color=c9d1d9" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=minhquantran04&hide_border=true&background=0d1117&ring=3382ed&fire=22c55e&currStreakLabel=3382ed&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" />
+</p>
+
+<!-- ===================== FOOTER ===================== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,100:3382ed&height=120&section=footer" />
