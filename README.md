@@ -33,7 +33,7 @@ public class Quan
     public string[] Stack     = { "Next.js", "React", "PostgreSQL", "Supabase" };
     public string[] Learning  = { "ASP.NET", "Docker", "Microservices", "Machine Learning" };
     public string   Goal      = "Project Manager / AI Engineer";
-    public string   English   = "TOEIC 820";
+    public string   English   = "TOEIC 825";
 }
 ```
 
